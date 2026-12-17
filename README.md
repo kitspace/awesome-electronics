@@ -123,7 +123,7 @@ This list is for websites, services, software, tools and more: everything that y
 - [LibrePCB](https://librepcb.org/) - A new, powerful and intuitive EDA tool for everyone, cross-platform and GNU GPLv3.
 - [Horizon EDA](https://github.com/horizon-eda/horizon) - A free and open source EDA tool with the focus on shortcut operation.
 - [EasyEDA](https://easyeda.com/) - Easy to use with both browser based and cross platform app versions. Integrates [LCSC](https://www.lcsc.com/products) and [JLCPCB](https://jlcpcb.com/parts) component catalogs with 3D models.
-- [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor) - Open source (AGPL-3.0) schematic and PCB editor that runs in the browser or as a desktop app. Opens and exports KiCad projects, and lets an AI assistant place and route the board.
+- [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor) - Open source (AGPL-3.0), AI-native schematic and PCB editor in the browser or as a desktop app. An AI assistant can draft the schematic and place and route the board while you see, edit or roll back every change. Opens and exports KiCad projects.
 
 ## Paid EDA Packages
 - [Altium](https://www.altium.com/) - PCB Design Software & Tools.
