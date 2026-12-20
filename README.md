@@ -166,6 +166,7 @@ This list is for websites, services, software, tools and more: everything that y
 - [Electronic Component Search Engine](https://componentsearchengine.com/) - Free access to schematic symbols, PCB footprints and 3D models.
 - [Yoo Need One - SMD Marking Database](https://smd.yooneed.one/) - Surface Mount Device (SMD) component marking database.
 - [JLCSearch](https://jlcsearch.tscircuit.com) - Find the most popular in-stock JLC components for different categories
+- [PartSpec](https://partspec.dev) - Free search engine for 13,635 STEP 3D CAD models (3,821 connectors, 3,699 electronics, 919 sensors, plus mechanical hardware) and 80 parametric generators, with mounting datums and SPDX licenses.
 
 
 ## Project Sharing Platforms
