@@ -99,6 +99,10 @@ This list is for websites, services, software, tools and more: everything that y
 - [Verilator](https://www.veripool.org/wiki/verilator) - Free, open source Verilog compiler. Test benches are in C++ or SystemC. Very fast, but limted to 2-state, cycle-based simulation, and synthesizeable code only.
 - [Icarus Verilog](https://steveicarus.github.io/iverilog/) - Free, open source verilog interpreter. Test benches are in behavioral verilog. Simulation is 4-state, and event-based.
 
+### Microcontroller Simulators
+
+- [SimLab](https://github.com/suzhiboy/Simlab) - Open-source STM32F103 simulator for Windows with a 3D breadboard, built-in C IDE with breakpoints, and logic-analyzer waveforms for tracing wiring faults pin by pin.
+
 ## Gerber Viewers
 
 ### Online
