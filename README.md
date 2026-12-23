@@ -250,6 +250,7 @@ This list is for websites, services, software, tools and more: everything that y
 ## 3D Part Models
 - [GrabCad](https://grabcad.com/library/electronic-components-1) - Community supported database of 3D models with a large number of electronic component models.
 - [3D ContentCentral](https://www.3dcontentcentral.com) - Website dedicated to 3D models of parts (requires login).
+- [IC Test Socket 3D STEP/DXF Library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) - MIT-licensed FreeCAD-generated STEP (AP214) 3D models and AutoCAD R12 DXF PCB keep-out layers for 54 JEDEC and power IC test sockets (no login required, archived on Zenodo: `10.5281/zenodo.25455169`).
 
 ## Other Lists
 - [nhivp/Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) - Embedded software development resources
